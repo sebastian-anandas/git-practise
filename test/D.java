@@ -15,6 +15,8 @@ public class D {
 
     
     private int p;
+
+    private int q;
     
 
 
