@@ -9,6 +9,8 @@ public class D {
 
     private int z;
     private int new_var;
+
+    private int m;
     
 
 
