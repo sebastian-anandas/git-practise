@@ -8,7 +8,8 @@ public class D {
     private int w;
 
     private int z;
-    private int new_var;
+    
+    private int p;
     
 
 
