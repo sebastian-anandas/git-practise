@@ -14,6 +14,8 @@ public class D {
 
     private int a;
     
+    private int b;
+    
 
     public void demo() {
         System.out.println("Demo method in class D");
