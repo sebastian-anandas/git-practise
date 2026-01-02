@@ -10,7 +10,13 @@ public class D {
     }
 
 
-    private int z;
+
+    private int m;
+
+    public int calculateResult(int x, int y) {
+        return x + y + m;
+    }
+
 
     private int a;
     
