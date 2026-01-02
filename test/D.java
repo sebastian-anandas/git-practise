@@ -5,12 +5,11 @@ public class D {
     private int x;
     private int y;
 
-    private int w;
+    private int m;
 
-    private int z;
-    
-    private int p;
-    
+    public int calculateResult(int x, int y) {
+        return x + y + m;
+    }
 
 
     public void demo() {
