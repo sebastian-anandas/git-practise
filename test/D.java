@@ -4,17 +4,6 @@ public class D {
 
     private int x;
     private int y;
-
-    private int w;
-
-    private int z;
-
-   
-
-    private int m;
-
-    
-    private int p;
     
 
 
