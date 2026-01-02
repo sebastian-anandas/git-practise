@@ -4,7 +4,10 @@ public class D {
 
     private int x;
     private int y;
-    
+
+    private int multiply(int x, int y) {
+        return x * y;
+    }
 
 
     public void demo() {
